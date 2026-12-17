@@ -91,3 +91,7 @@ print(produk4.tampilkan_info())
 print(produk5.tampilkan_info())
 print(produk6.tampilkan_info())
 print(produk7.tampilkan_info())
+
+Transaksi.hitung_total_bayar(harga = 7000)
+Transaksi.hitung_total_bayar(jumlah = 3)
+Transaksi.hitung_total_bayar()
