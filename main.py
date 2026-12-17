@@ -6,6 +6,8 @@ from produk_elektronik import ProdukElektronik
 from produk_pakaian import ProdukPakaian
 from produk_buku import ProdukBuku
 from produk_makanan import ProdukMakanan
+from pembayaran import PembayaranTunai
+from pembayaran import PembayaranQR
 
 produk1 = Produk("P001", "Keyboard", 250000, 10)
 produk2 = Produk("P002", "Mouse", 100000, 6)
@@ -72,6 +74,7 @@ print("Total Pembayaran          :", belanja.get_total())
 belanja.tampilkan_rincian()
 print("Stok Sebelum Checkout     :", produk1.get_stok(), produk2.get_stok())
 print("Status Checkout           :", belanja.checkout()) # Checkout ditolak karena stok Keyboard tidak cukup (False)
+proses(pembayaran_tunai)
 
 
 
