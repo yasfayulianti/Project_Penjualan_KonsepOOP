@@ -1,4 +1,5 @@
-Import Transaksi from transaksi
+from transaksi import Transaksi
+
 class PembayaranTunai:
   def bayar(self):
     return "Bayar tunai"
