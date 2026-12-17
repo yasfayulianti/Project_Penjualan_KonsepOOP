@@ -46,3 +46,6 @@ class Transaksi:
             produk.kurangi_stok(jumlah)
         self.__selesai = True
         return True
+
+  def hitung_total_bayar(harga = 5000, jumlah = 1)
+      return harga*jumlah
