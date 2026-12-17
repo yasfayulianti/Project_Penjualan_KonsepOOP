@@ -74,7 +74,7 @@ print("Total Pembayaran          :", belanja.get_total())
 belanja.tampilkan_rincian()
 print("Stok Sebelum Checkout     :", produk1.get_stok(), produk2.get_stok())
 print("Status Checkout           :", belanja.checkout()) # Checkout ditolak karena stok Keyboard tidak cukup (False)
-proses(pembayaran_tunai)
+proses(PembayaranTunai())
 
 
 
